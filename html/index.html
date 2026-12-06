@@ -1,25 +1,39 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Colorie Counter</title>
     <script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body>
-    <div id="main_container" class="min-h-screen w-full bg-gray-300 flex justify-center items-center">
-        <div id="secondry_div" class="flex flex-column justify-between items-space-evenly my-6 gap-4 px-2 py-4 bg-gray-200 shadow-md shadow-[#333] rounded-lg w-[400px] h-[450px]">
-            <!-- <h1>Colorie Counter</h1> -->
-            <div id="input_div" class="h-8 p-2 w-full ">
-            <input type="text" name="food_input" id="food_input" placeholder="Enter food" class="h-[30px] w-3/4 p-2 rounded-md  outline-none focus:outline-blue-500">
-            <button class="bg-blue-500 px-4 py-1 text-center font-semibold text-white rounded-lg hover:bg-blue-600">click</button>
-            </div>
-            <div id="result_div">
-                <ul id="eachFoodColorie"></ul>
-                div
-            </div>
+  </head>
+  <body>
+    <div
+      id="main_container"
+      class="min-h-screen w-full bg-gray-300 flex justify-center items-center"
+    >
+      <div
+        id="secondry_div"
+        class="flex flex-column justify-between items-space-evenly my-6 gap-4 px-2 py-4 bg-gray-200 shadow-md shadow-[#333] rounded-lg w-[400px] h-[450px]"
+      >
+        <div id="input_div" class="h-8 p-2 w-full">
+          <input
+            type="text"
+            name="food_input"
+            id="food_input"
+            placeholder="Enter food"
+            class="h-[30px] w-3/4 p-2 rounded-md outline-none focus:outline-blue-500"
+          />
+          <button
+            class="bg-blue-500 px-4 py-1 text-center font-semibold text-white rounded-lg hover:bg-blue-600"
+          >
+            click
+          </button>
         </div>
-
+        <!-- <div id="result_div">
+          <ul id="eachFoodColorie"></ul>
+          <div><b>Total</b>: <span id="total_colories"></span></div>
+        </div> -->
+      </div>
     </div>
-</body>
+  </body>
 </html>
